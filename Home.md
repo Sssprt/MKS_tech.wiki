@@ -1,3 +1,5 @@
+![mks_tech_wiki](https://cdn.modrinth.com/data/rSCaRZtH/images/5dea5d4028920e35cf529f427a020d29d03292c8.png)
+
 # Welcome to the MKS_tech wiki!<br>
 Here you will probably get answers to your questions.<br>
 
